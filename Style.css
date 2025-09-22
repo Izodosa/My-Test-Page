@@ -1,0 +1,33 @@
+h1{
+    color: burlywood;
+    background-color: black;
+    text-align: center;
+    border: 50px dotted;
+    margin: 20 px auto 20px auto;
+    width: 200px;
+    height: 100px;
+    padding: 30px;
+    vertical-align: middle;
+}
+.intro{
+    color: brown;
+}
+.veg{
+    color: green;
+
+}
+.pro{
+    color: yellow;
+}
+.car{
+    color: red;
+}
+.org{
+    color: orange;
+}
+.ex{
+    color: blue;
+}
+.new{
+    color: purple;
+}
